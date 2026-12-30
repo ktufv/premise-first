@@ -1,0 +1,6 @@
+interface:
+  display_name: "前提先行"
+  short_description: "想法还模糊时先问透，不直接给方案"
+  default_prompt: "用 premise-first 帮我梳理这个想法，先别出方案，分组提问，我回编号。"
+policy:
+  allow_implicit_invocation: true
